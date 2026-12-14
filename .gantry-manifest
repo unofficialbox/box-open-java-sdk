@@ -6,6 +6,7 @@ docs/auth.md
 docs/chunked-upload.md
 docs/errors.md
 docs/managers/AiManager.md
+docs/managers/AiSessionsManager.md
 docs/managers/AiStudioManager.md
 docs/managers/AppItemAssociationsManager.md
 docs/managers/ArchivesManager.md
@@ -105,6 +106,8 @@ src/main/java/dev/unofficialbox/core/Json.java
 src/main/java/dev/unofficialbox/core/Tristate.java
 src/main/java/dev/unofficialbox/internal/Internal.java
 src/main/java/dev/unofficialbox/managers/AiManager.java
+src/main/java/dev/unofficialbox/managers/AiSessionsListPaginator.java
+src/main/java/dev/unofficialbox/managers/AiSessionsManager.java
 src/main/java/dev/unofficialbox/managers/AiStudioListAiAgentsPaginator.java
 src/main/java/dev/unofficialbox/managers/AiStudioManager.java
 src/main/java/dev/unofficialbox/managers/AppItemAssociationsListFilePaginator.java
@@ -330,6 +333,10 @@ src/main/java/dev/unofficialbox/model/schemas/AiMultipleAgentResponse.java
 src/main/java/dev/unofficialbox/model/schemas/AiOptionsRules.java
 src/main/java/dev/unofficialbox/model/schemas/AiResponse.java
 src/main/java/dev/unofficialbox/model/schemas/AiResponseFull.java
+src/main/java/dev/unofficialbox/model/schemas/AiSession.java
+src/main/java/dev/unofficialbox/model/schemas/AiSessionSource.java
+src/main/java/dev/unofficialbox/model/schemas/AiSessionType.java
+src/main/java/dev/unofficialbox/model/schemas/AiSessions.java
 src/main/java/dev/unofficialbox/model/schemas/AiSingleAgentResponse.java
 src/main/java/dev/unofficialbox/model/schemas/AiSingleAgentResponseFull.java
 src/main/java/dev/unofficialbox/model/schemas/AiSingleAgentResponseType.java
@@ -642,6 +649,7 @@ src/main/java/dev/unofficialbox/model/schemas/FolderUploadEmail.java
 src/main/java/dev/unofficialbox/model/schemas/FolderUploadEmailAccess.java
 src/main/java/dev/unofficialbox/model/schemas/GenericSource.java
 src/main/java/dev/unofficialbox/model/schemas/GetAgentDefaultMode.java
+src/main/java/dev/unofficialbox/model/schemas/GetAiSessionsSort.java
 src/main/java/dev/unofficialbox/model/schemas/GetAuthorizeResponseType.java
 src/main/java/dev/unofficialbox/model/schemas/GetCollaborationsStatus.java
 src/main/java/dev/unofficialbox/model/schemas/GetContentTypes.java

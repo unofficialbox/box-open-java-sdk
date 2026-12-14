@@ -44,7 +44,7 @@ var result = client.search.queryByMetadata(new MetadataQuery(/* … */));
 | `include_recent_shared_links` | query | `Boolean` | no |
 | `fields` | query | `List<String>` | no |
 | `offset` | query | `Long` | no |
-| `deleted_user_ids` | query | `List<String>` | no |
+| `deleter_user_ids` | query | `List<String>` | no |
 | `deleted_at_range` | query | `List<String>` | no |
 
 **Returns:** `SearchResultsResponse`
