@@ -613,6 +613,7 @@ src/main/java/dev/unofficialbox/model/schemas/FileRequestStatus.java
 src/main/java/dev/unofficialbox/model/schemas/FileRequestType.java
 src/main/java/dev/unofficialbox/model/schemas/FileRequestUpdateRequest.java
 src/main/java/dev/unofficialbox/model/schemas/FileSharedLink.java
+src/main/java/dev/unofficialbox/model/schemas/FileSharedLinkPermissions.java
 src/main/java/dev/unofficialbox/model/schemas/FileVersion.java
 src/main/java/dev/unofficialbox/model/schemas/FileVersionBase.java
 src/main/java/dev/unofficialbox/model/schemas/FileVersionBaseType.java
